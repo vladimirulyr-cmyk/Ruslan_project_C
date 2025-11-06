@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 def greeting():
-    return {"message": "Здравствуйте! Добро пожаловать на FastAPI with Vercel"}
+    return {"message": "Добро пожаловать на FastAPI with Vercel"}
 
 @app.get("/hello/{name}")
 def hello(name: str):
